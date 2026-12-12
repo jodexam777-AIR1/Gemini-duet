@@ -1,0 +1,45 @@
+{
+ "tid": "CLONE_C06_013",
+ "ids": [
+  "NTPC:6a42437e9202ccab3af36efb",
+  "NTPC:61e001c2e06577ddb3a17bf8",
+  "CGL:2021_T1_2022-04-21_S3#12",
+  "CGL:2019_T2_2020-11-18_shift_unspecified#33",
+  "CGL:2016_T2_2016-11-30_shift_unspecified#93",
+  "SSC:CHSL_2024_37#06",
+  "CDS:2016_CDS_I:065",
+  "CGL26:12_Oct_S3_Q2566",
+  "CGL26:14_Oct_S3_Q3164",
+  "CGL26:15_Oct_S3_Q3459",
+  "CGL26:23_Oct_S2_Q4256",
+  "CGL:2017_T2_2018-02-21_shift_unspecified#56"
+ ],
+ "outs": [
+  "OUTPUT/C06/CLONE_T/NTPC_6a42437e9202ccab3af36efb_8d6747.md",
+  "OUTPUT/C06/CLONE_T/NTPC_61e001c2e06577ddb3a17bf8_473573.md",
+  "OUTPUT/C06/CLONE_T/CGL_2021_T1_2022_04_21_S3_12_c0b5e1.md",
+  "OUTPUT/C06/CLONE_T/CGL_2019_T2_2020_11_18_shift_unspecified_33_ceddb1.md",
+  "OUTPUT/C06/CLONE_T/CGL_2016_T2_2016_11_30_shift_unspecified_93_ca7900.md",
+  "OUTPUT/C06/CLONE_T/SSC_CHSL_2024_37_06_c23fa9.md",
+  "OUTPUT/C06/CLONE_T/CDS_2016_CDS_I_065_cf5b03.md",
+  "OUTPUT/C06/CLONE_T/CGL26_12_Oct_S3_Q2566_b0b7b2.md",
+  "OUTPUT/C06/CLONE_T/CGL26_14_Oct_S3_Q3164_48de84.md",
+  "OUTPUT/C06/CLONE_T/CGL26_15_Oct_S3_Q3459_2b642f.md",
+  "OUTPUT/C06/CLONE_T/CGL26_23_Oct_S2_Q4256_7d3e0d.md",
+  "OUTPUT/C06/CLONE_T/CGL_2017_T2_2018_02_21_shift_unspecified_56_674f9e.md"
+ ],
+ "final": {
+  "NTPC:6a42437e9202ccab3af36efb": "A",
+  "NTPC:61e001c2e06577ddb3a17bf8": "C",
+  "CGL:2021_T1_2022-04-21_S3#12": "C",
+  "CGL:2019_T2_2020-11-18_shift_unspecified#33": "C",
+  "CGL:2016_T2_2016-11-30_shift_unspecified#93": "C",
+  "SSC:CHSL_2024_37#06": "C",
+  "CDS:2016_CDS_I:065": "C",
+  "CGL26:12_Oct_S3_Q2566": "A",
+  "CGL26:14_Oct_S3_Q3164": "B",
+  "CGL26:15_Oct_S3_Q3459": "D",
+  "CGL26:23_Oct_S2_Q4256": "C",
+  "CGL:2017_T2_2018-02-21_shift_unspecified#56": "D"
+ }
+}
