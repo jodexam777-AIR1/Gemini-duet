@@ -1,0 +1,20 @@
+{
+ "ids": [
+  "CDS:2017_CDS_II:049",
+  "NTPC:68dfb03a6ee7e5466517d015",
+  "CGL:2017_T2_2018-02-19_shift_unspecified#42",
+  "CDS:2021_CDS_I:033"
+ ],
+ "sids": [
+  "CDS_2017_CDS_II_049_6dcadc",
+  "NTPC_68dfb03a6ee7e5466517d015_38528b",
+  "CGL_2017_T2_2018_02_19_shift_unspecified_42_b8faa2",
+  "CDS_2021_CDS_I_033_c66326"
+ ],
+ "final": {
+  "CDS:2017_CDS_II:049": "A",
+  "NTPC:68dfb03a6ee7e5466517d015": "B",
+  "CGL:2017_T2_2018-02-19_shift_unspecified#42": "A",
+  "CDS:2021_CDS_I:033": "C"
+ }
+}
