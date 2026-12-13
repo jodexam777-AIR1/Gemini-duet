@@ -1,0 +1,15 @@
+{
+ "tid": "CLONE_C05_134",
+ "ids": [
+  "NTPC:6213c150ead264483aaafd16",
+  "NTPC:627a49c50fa829a52433693e"
+ ],
+ "outs": [
+  "OUTPUT/C05/CLONE_T/NTPC_6213c150ead264483aaafd16_35b87f.md",
+  "OUTPUT/C05/CLONE_T/NTPC_627a49c50fa829a52433693e_82b850.md"
+ ],
+ "final": {
+  "NTPC:6213c150ead264483aaafd16": "D",
+  "NTPC:627a49c50fa829a52433693e": "C"
+ }
+}

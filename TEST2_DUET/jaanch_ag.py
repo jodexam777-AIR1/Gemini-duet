@@ -20,6 +20,7 @@ def expln_errs(t, final, short=True):
     lo, hi = (500, 6000) if short else (1100, 11000)
     if not (lo <= len(t) <= hi): e.append('lambai %d (chahiye %d–%d akshar)' % (len(t), lo, hi))
     if not khatam_txt(t): e.append('aakhri line "KHATAM" nahi')
+    return e
 
 # Chalao: python jaanch_ag.py CLONE_C06_021      (ek batch)
 #         python jaanch_ag.py NEON               (poori katar ka haal)

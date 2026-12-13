@@ -1,0 +1,12 @@
+{
+ "tid": "CLONE_C01_099",
+ "ids": [
+  "CDS:2018_CDS_II:091"
+ ],
+ "outs": [
+  "OUTPUT/C01/CLONE_T/CDS_2018_CDS_II_091_4cf413.md"
+ ],
+ "final": {
+  "CDS:2018_CDS_II:091": "D"
+ }
+}

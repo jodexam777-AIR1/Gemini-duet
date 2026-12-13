@@ -1,0 +1,45 @@
+{
+ "tid": "CLONE_C01_002",
+ "ids": [
+  "NTPC:68d117ad61053f0ca92876cf",
+  "NTPC:68d12e3ec7553e2b1e853fae",
+  "NTPC:68d21dbcd6e52a108a07eaff",
+  "NTPC:68e005df3e24040dcb267b95",
+  "NTPC:68f09f24dcbe1ae2e1a7a8af",
+  "NTPC:68f4f1e13aeb1d2bcee809ee",
+  "NTPC:627ba18d0377fe96ff433e3c",
+  "NTPC:5ea6a707f60d5d53737061ae",
+  "NTPC:5eccb6a7f60d5d024b9c0d3f",
+  "SSC:CPO_2017_05#20",
+  "NTPC:627a1dbe378beb762afdfd30",
+  "SSC:CHSL_2018_53#21"
+ ],
+ "outs": [
+  "OUTPUT/C01/CLONE_T/NTPC_68d117ad61053f0ca92876cf_63d5ff.md",
+  "OUTPUT/C01/CLONE_T/NTPC_68d12e3ec7553e2b1e853fae_def692.md",
+  "OUTPUT/C01/CLONE_T/NTPC_68d21dbcd6e52a108a07eaff_67dbca.md",
+  "OUTPUT/C01/CLONE_T/NTPC_68e005df3e24040dcb267b95_52bae2.md",
+  "OUTPUT/C01/CLONE_T/NTPC_68f09f24dcbe1ae2e1a7a8af_caeee9.md",
+  "OUTPUT/C01/CLONE_T/NTPC_68f4f1e13aeb1d2bcee809ee_146fde.md",
+  "OUTPUT/C01/CLONE_T/NTPC_627ba18d0377fe96ff433e3c_06a70c.md",
+  "OUTPUT/C01/CLONE_T/NTPC_5ea6a707f60d5d53737061ae_68edaf.md",
+  "OUTPUT/C01/CLONE_T/NTPC_5eccb6a7f60d5d024b9c0d3f_123687.md",
+  "OUTPUT/C01/CLONE_T/SSC_CPO_2017_05_20_97ae75.md",
+  "OUTPUT/C01/CLONE_T/NTPC_627a1dbe378beb762afdfd30_23fea0.md",
+  "OUTPUT/C01/CLONE_T/SSC_CHSL_2018_53_21_7f2910.md"
+ ],
+ "final": {
+  "NTPC:68d117ad61053f0ca92876cf": "D",
+  "NTPC:68d12e3ec7553e2b1e853fae": "D",
+  "NTPC:68d21dbcd6e52a108a07eaff": "C",
+  "NTPC:68e005df3e24040dcb267b95": "D",
+  "NTPC:68f09f24dcbe1ae2e1a7a8af": "C",
+  "NTPC:68f4f1e13aeb1d2bcee809ee": "A",
+  "NTPC:627ba18d0377fe96ff433e3c": "D",
+  "NTPC:5ea6a707f60d5d53737061ae": "B",
+  "NTPC:5eccb6a7f60d5d024b9c0d3f": "C",
+  "SSC:CPO_2017_05#20": "A",
+  "NTPC:627a1dbe378beb762afdfd30": "C",
+  "SSC:CHSL_2018_53#21": "C"
+ }
+}
