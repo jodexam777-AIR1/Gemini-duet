@@ -2,12 +2,12 @@
 
 ---
 
-**Dono bracket khol — beech wala pad har baar 2.**
+**Dono bracket khol — beech wala term har baar 2.**
 
 > (sin θ + cosec θ)² = sin²θ + cosec²θ + 2
 > (cos θ + sec θ)² = cos²θ + sec²θ + 2
 
-Kyun beech wala seedha 2? 2ab me ab = sin θ × cosec θ = 1 (dono ek doosre ke ulte), aur cos θ × sec θ = 1. Ise sin-cos me khol ke likhte to waqt jaata aur pad chhootne ka darr rehta.
+Kyun beech wala seedha 2? 2ab me ab = sin θ × cosec θ = 1 (dono ek doosre ke ulte), aur cos θ × sec θ = 1. Ise sin-cos me khol ke likhte to waqt jaata aur term chhootne ka darr rehta.
 
 ---
 

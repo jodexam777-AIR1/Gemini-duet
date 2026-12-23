@@ -37,7 +37,7 @@ D (tan²x) — aakhri + 1 bhool gaye. A (cosec²x) — bhinn ulti padh ke cot x 
 
 ---
 
-🎯 Kamzori: x = 0° daalo → upar 0, neeche 2 − 1 = 1 → 0² + 1 = 1. sec²0° = 1 ✓, tan²0° = 0, cosec²0° aur cot²0° bante hi nahi (1/0) → A, C, D kate (~8 sec). Kab fail ✗: x = 90° pe neeche wala pad 0 → expression ka maan hi nahi, kuch pata nahi chalta.
+🎯 Kamzori: x = 0° daalo → upar 0, neeche 2 − 1 = 1 → 0² + 1 = 1. sec²0° = 1 ✓, tan²0° = 0, cosec²0° aur cot²0° bante hi nahi (1/0) → A, C, D kate (~8 sec). Kab fail ✗: x = 90° pe neeche wala term 0 → expression ka maan hi nahi, kuch pata nahi chalta.
 
 **Jawab: (B) sec²x** ✅
 

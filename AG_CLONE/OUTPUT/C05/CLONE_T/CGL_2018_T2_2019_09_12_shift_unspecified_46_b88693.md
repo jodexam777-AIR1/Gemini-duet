@@ -4,7 +4,7 @@
 
 **Shabd: ϕ.** Ye bas ek Greek akshar hai (phi), θ jaisa hi ek angle. Iska koi alag niyam nahi.
 
-**Koi shart nahi, koi value nahi** — matlab jawab ϕ pe nirbhar nahi karega, ek fixed number aayega. Aisa raasta chahiye jisme saare ϕ wale pad kat jaayein.
+**Koi shart nahi, koi value nahi** — matlab jawab ϕ pe nirbhar nahi karega, ek fixed number aayega. Aisa raasta chahiye jisme saare ϕ wale term kat jaayein.
 
 ---
 
@@ -21,7 +21,7 @@ Kyun upar 1 ko sin² + cos² likha? Upar akele 1 ko do tukdon me baantne ka yahi
 
 ---
 
-**Ab tan-cot me laao (baaki pad tan², cot² me hain):**
+**Ab tan-cot me laao (baaki term tan², cot² me hain):**
 
 > sec²ϕ + cosec²ϕ = (1 + tan²ϕ) + (1 + cot²ϕ) = 2 + tan²ϕ + cot²ϕ
 > Expression = tan²ϕ + cot²ϕ − (2 + tan²ϕ + cot²ϕ) = −2

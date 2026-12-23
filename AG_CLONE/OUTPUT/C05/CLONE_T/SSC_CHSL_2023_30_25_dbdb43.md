@@ -4,12 +4,12 @@
 
 **Pehle pul badal: tan-sec wala pul yahan kaam nahi aayega.**
 
-Namune me 1 = sec²θ − tan²θ toda tha. Yahan pad cot aur cosec hain, to unka apna pul chahiye:
+Namune me 1 = sec²θ − tan²θ toda tha. Yahan term cot aur cosec hain, to unka apna pul chahiye:
 
 > 1 + cot²θ = cosec²θ → cosec²θ − cot²θ = 1
 > 1 = (cosec θ + cot θ)(cosec θ − cot θ)
 
-Kyun ye pul? sec²θ − tan²θ lagate to cot-cosec ke beech sec-tan aa ghuste aur kuch common na nikalta. Jis jodi ke pad expression me hain, usi ka pul lagta hai.
+Kyun ye pul? sec²θ − tan²θ lagate to cot-cosec ke beech sec-tan aa ghuste aur kuch common na nikalta. Jis jodi ke term expression me hain, usi ka pul lagta hai.
 
 ---
 

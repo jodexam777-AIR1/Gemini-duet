@@ -19,7 +19,7 @@ Sawaal do hisson me: pehle bhinn, phir sin²53° + cos 53° sin 37°.
 > Neeche: cos 58° = cos(90° − 32°) = sin 32° → cos²32° + sin²32° = 1
 > Bhinn = 1/1 = 1
 
-Kyun 58° ko 32° me badla? Upar dono pad sin² hain aur angle alag — do sin² ke jod pe koi identity nahi. 58° ka sin, 32° ka cos bante hi ek angle pe sin² + cos² aa gaya, jo hamesha 1. Neeche bhi yahi.
+Kyun 58° ko 32° me badla? Upar dono term sin² hain aur angle alag — do sin² ke jod pe koi identity nahi. 58° ka sin, 32° ka cos bante hi ek angle pe sin² + cos² aa gaya, jo hamesha 1. Neeche bhi yahi.
 
 ---
 
@@ -37,7 +37,7 @@ Kyun sin 37° hi badla? sin²53° pehle se 53° pe hai, aur cos 53° bhi. Sirf s
 
 🛑 Ruk. Option D (1) yahin baitha hai.
 
-Bhinn = 1 aate hi lagta hai kaam khatam. Galat kyun: plus ke baad do pad aur hain (sin²53° aur cos 53° sin 37°), aur wo milke ek aur 1 dete hain. Bhinn wala 1 aur baad wala 1 — dono jodo.
+Bhinn = 1 aate hi lagta hai kaam khatam. Galat kyun: plus ke baad do term aur hain (sin²53° aur cos 53° sin 37°), aur wo milke ek aur 1 dete hain. Bhinn wala 1 aur baad wala 1 — dono jodo.
 
 ---
 
@@ -45,7 +45,7 @@ Bhinn = 1 aate hi lagta hai kaam khatam. Galat kyun: plus ke baad do pad aur hai
 
 **Jawab: (A) 2** ✅
 
-✗ Agar aakhri pad cos 53° sin 37° ki jagah sin 53° cos 37° hota → cos 37° = sin 53° → sin²53° + sin²53° = 2 sin²53° ≈ 1.28, 1 nahi → kul ≈ 2.28, tab 2 galat.
+✗ Agar aakhri term cos 53° sin 37° ki jagah sin 53° cos 37° hota → cos 37° = sin 53° → sin²53° + sin²53° = 2 sin²53° ≈ 1.28, 1 nahi → kul ≈ 2.28, tab 2 galat.
 
 **Bas itna:** 32–58 se bhinn 1/1 = 1, sin 37° = cos 53° se baaki 1 → kul 2; bhinn ke 1 pe mat ruko.
 

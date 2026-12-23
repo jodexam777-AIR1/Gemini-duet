@@ -32,7 +32,7 @@ Kyun 169 se jhagda nahi? 169 upar wale ke neeche bhi hai aur cos²x ke neeche bh
 
 🛑 Ruk. Option A (117/36) bhi neeche 36 ke saath baitha hai — wahi jaal hai.
 
-Ye tab banta hai jab upar 2(1 + sin²x) ki jagah 2 + 2 sin x likh diya (square chhoot gaya): 2 + 10/13 = 36/13 → × 169/144 = 13/4 = 117/36. Galat kyun: bracket kholne pe sin x wale pad (+2 sin x, −2 sin x) to kat chuke; bacha sirf 1² aur sin²x ka jod — sin x akela bachta hi nahi.
+Ye tab banta hai jab upar 2(1 + sin²x) ki jagah 2 + 2 sin x likh diya (square chhoot gaya): 2 + 10/13 = 36/13 → × 169/144 = 13/4 = 117/36. Galat kyun: bracket kholne pe sin x wale term (+2 sin x, −2 sin x) to kat chuke; bacha sirf 1² aur sin²x ka jod — sin x akela bachta hi nahi.
 
 **Check, bracket khol ke:** (18/13)² + (8/13)² = (324 + 64)/169 = 388/169 ✓ → ÷ 144/169 → 97/36 ✓
 

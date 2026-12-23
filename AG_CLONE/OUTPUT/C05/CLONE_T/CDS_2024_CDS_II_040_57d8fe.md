@@ -4,7 +4,7 @@
 
 **Sabse zaroori baat: sin³ aur cos³ dekh ke a³ − b³ mat lagana.**
 
-Wo formula do alag cheezon ke cube ke farak pe lagta hai. Yahan upar ek hi cheez (sin θ) ki do power hain — sin θ aur sin³θ; neeche cos θ aur cos³θ. Jab ek hi cheez har pad me ho, use common nikaal.
+Wo formula do alag cheezon ke cube ke farak pe lagta hai. Yahan upar ek hi cheez (sin θ) ki do power hain — sin θ aur sin³θ; neeche cos θ aur cos³θ. Jab ek hi cheez har term me ho, use common nikaal.
 
 ---
 

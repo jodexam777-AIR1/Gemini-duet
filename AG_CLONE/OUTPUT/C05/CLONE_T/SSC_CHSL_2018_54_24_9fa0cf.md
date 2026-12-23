@@ -1,4 +1,4 @@
-**Namuna (CGL 2024, 5/√3 − cosec 60°) jaisa hi hai — bas yahan cosec 60° ki jagah cosec 30° hai, minus ki jagah plus, aur pehla pad 1/3 hai — kahin root nahi.**
+**Namuna (CGL 2024, 5/√3 − cosec 60°) jaisa hi hai — bas yahan cosec 60° ki jagah cosec 30° hai, minus ki jagah plus, aur pehla term 1/3 hai — kahin root nahi.**
 
 ---
 
@@ -41,6 +41,6 @@ cos 30° = √3/2 ko palat diya to 2/√3 aata — wo cosec 30° nahi, sec 30° 
 
 ✗ Agar cosec 30° ki jagah cosec 60° hota → 1/3 + 2/√3 = (1 + 2√3)/3 ≈ 1.49 → jawab me √3 aa jaata, tab "root aa hi nahi sakta" wali kaat fail.
 
-**Bas itna:** cosec 30° = 1/sin 30° = 2; 1/3 + 2 = 7/3; dono pad bina root, to jawab bhi bina root.
+**Bas itna:** cosec 30° = 1/sin 30° = 2; 1/3 + 2 = 7/3; dono term bina root, to jawab bhi bina root.
 
 KHATAM | SSC:CHSL_2018_54#24

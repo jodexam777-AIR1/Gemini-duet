@@ -1,4 +1,4 @@
-**Namuna (CHSL, 7 sin²θ + 3 cos²θ = 4 → 30°) jaisa hi hai — bas yahan chhota gunak 3 aur RHS 3 barabar hain, isliye bacha hua pad seedha 0 ho jaata hai; range bhi 0° ≤ A ≤ 90° (barabar ke saath).**
+**Namuna (CHSL, 7 sin²θ + 3 cos²θ = 4 → 30°) jaisa hi hai — bas yahan chhota gunak 3 aur RHS 3 barabar hain, isliye bacha hua term seedha 0 ho jaata hai; range bhi 0° ≤ A ≤ 90° (barabar ke saath).**
 
 ---
 

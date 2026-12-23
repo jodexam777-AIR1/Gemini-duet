@@ -2,7 +2,7 @@
 
 ---
 
-**Options sab number (9, 11, 13, 15) → x wale saare pad kat-ne hi hain.**
+**Options sab number (9, 11, 13, 15) → x wale saare term kat-ne hi hain.**
 
 (sin x)⁶ ka matlab sin⁶x hi hai — sin x ki chhathi ghaat. Aur 4(sin x)⁶ + 4(cos x)⁶ = 4(sin⁶x + cos⁶x); jodi isliye banaai kyunki identity jode pe hi lagti hai, akele sin⁶x pe nahi.
 
@@ -40,7 +40,7 @@ Value = 13. Bahar ke 3, 6, 4 isi liye chune gaye the.
 
 ---
 
-🎯 Kamzori: options sab number → x = 0° daalo: 3(0 − 1)⁴ + 6(0 + 1)² + 4 × 0 + 4 × 1 = 3 + 6 + 4 = 13 → A, B, D kate (~8 sec). Kab fail ✗: jab options me x wali expression ho, ya 0° pe koi pad bane hi na (cot 0°, cosec 0°).
+🎯 Kamzori: options sab number → x = 0° daalo: 3(0 − 1)⁴ + 6(0 + 1)² + 4 × 0 + 4 × 1 = 3 + 6 + 4 = 13 → A, B, D kate (~8 sec). Kab fail ✗: jab options me x wali expression ho, ya 0° pe koi term bane hi na (cot 0°, cosec 0°).
 
 **Jawab: (C) 13** ✅
 

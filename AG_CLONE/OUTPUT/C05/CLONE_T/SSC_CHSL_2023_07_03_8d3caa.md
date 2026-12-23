@@ -1,4 +1,4 @@
-**Namuna (CGL 2023, chaar square ratio ka jod-ghatao) jaisa hi hai — bas yahan angle ek hi θ = 45° hai, aur sirf do pad (2 cosec²θ, 3 sec²θ) hain.**
+**Namuna (CGL 2023, chaar square ratio ka jod-ghatao) jaisa hi hai — bas yahan angle ek hi θ = 45° hai, aur sirf do term (2 cosec²θ, 3 sec²θ) hain.**
 
 ---
 
@@ -16,13 +16,13 @@ cosec, sec ko sin, cos ka ulta karke kyun nikala? cosec = 1/sin, sec = 1/cos —
 
 > 2 × 2 + 3 × 2 = 4 + 6 = 10
 
-Ya ek hi baar: dono pad ki value same 2 hai, to gunak pehle jod:
+Ya ek hi baar: dono term ki value same 2 hai, to gunak pehle jod:
 
 > (2 + 3) × 2 = 5 × 2 = 10
 
 Option A.
 
-Gunak pehle kyun joda? Namune me jodi same neeche wale pado se bani thi; yahan dono pad ki value hi same hai, to ek guna me kaam — do alag guna ka jhanjhat hi nahi.
+Gunak pehle kyun joda? Namune me jodi same neeche wale pado se bani thi; yahan dono term ki value hi same hai, to ek guna me kaam — do alag guna ka jhanjhat hi nahi.
 
 Par ye chhota raasta sirf 45° ka hai — θ ka knob ghuma ke dekh:
 

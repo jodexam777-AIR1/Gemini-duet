@@ -4,7 +4,7 @@ Sawaal me bada P likha hai, options me chhota p — dono ek hi cheez maan ke cha
 
 ---
 
-**Pehle dono pad ek angle pe.**
+**Pehle dono term ek angle pe.**
 
 > 27° + 63° = 90°
 > cos 63° = cos(90° − 27°) = sin 27°

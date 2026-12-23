@@ -16,7 +16,7 @@ Neeche ka (sin A + cos A) kat gaya. Bacha:
 
 > sin²A + cos²A − sin A cos A = 1 − sin A cos A
 
-Kyun sin²A + cos²A ki jodi banayi? Wo har A pe 1 hai — do pad ek number me simat gaye, aur roop options jaisa "1 − ___" ban gaya.
+Kyun sin²A + cos²A ki jodi banayi? Wo har A pe 1 hai — do term ek number me simat gaye, aur roop options jaisa "1 − ___" ban gaya.
 
 ---
 

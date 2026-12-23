@@ -17,7 +17,7 @@ Kyun LCM? Alag-alag bhinn me kuch nahi kat-ta; jodne pe hi upar sin²A aur cos²
 > upar = 1 − 2 sin A + sin²A + cos²A
 > = 1 − 2 sin A + 1 = 2 − 2 sin A = 2(1 − sin A)
 
-Kyun sin²A + cos²A ko 1 kiya aur 2 common nikaala? Isi se upar 2(1 − sin A) banta hai, jo neeche ke (1 − sin A) se mel khaata hai. Ye na karte to upar chaar pad pade rehte aur neeche se kuch nahi kat-ta.
+Kyun sin²A + cos²A ko 1 kiya aur 2 common nikaala? Isi se upar 2(1 − sin A) banta hai, jo neeche ke (1 − sin A) se mel khaata hai. Ye na karte to upar chaar term pade rehte aur neeche se kuch nahi kat-ta.
 
 ---
 
@@ -30,7 +30,7 @@ Kyun sin²A + cos²A ko 1 kiya aur 2 common nikaala? Isi se upar 2(1 − sin A) 
 
 🤔 Ab tu poochega: "Sign badla (1 + sin se 1 − sin), to jawab bhi badla hona chahiye na?"
 
-Sahi pakda — par nahi badla. Sign sirf beech wale pad me gaya (+2 sin A ki jagah −2 sin A). Upar fir bhi 2 × (wahi bracket) bana jo neeche hai, wo kat gaya, aur neeche akela cos A hi bacha. Jawab tab badalta hai jab akela ratio badle — 1 − cos A ke saath akela sin A hota to 2 cosec A aata.
+Sahi pakda — par nahi badla. Sign sirf beech wale term me gaya (+2 sin A ki jagah −2 sin A). Upar fir bhi 2 × (wahi bracket) bana jo neeche hai, wo kat gaya, aur neeche akela cos A hi bacha. Jawab tab badalta hai jab akela ratio badle — 1 − cos A ke saath akela sin A hota to 2 cosec A aata.
 
 ---
 

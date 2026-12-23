@@ -19,12 +19,12 @@ Kyun badla? sec² − tan² = 1 ek hi angle pe lagti hai. 25° aur 65° alag rah
 
 ---
 
-**Neeche: pehle pad gin.**
+**Neeche: pehle term gin.**
 
 > 5°, 7°, 9°, …, 85° (har baar +2)
-> Pad = (85 − 5)/2 + 1 = 41
+> Term = (85 − 5)/2 + 1 = 41
 
-Kyun gina? 41 odd hai → ek pad akela bachega. Bina gine ye pata hi nahi chalta, aur akela pad 1 gin liya jaata.
+Kyun gina? 41 odd hai → ek term akela bachega. Bina gine ye pata hi nahi chalta, aur akela term 1 gin liya jaata.
 
 > sin²5° + sin²85° = sin²5° + cos²5° = 1
 > (7°, 83°), …, (43°, 47°) → har ek 1 → kul 20 jodi = 20
@@ -41,7 +41,7 @@ Kyun gina? 41 odd hai → ek pad akela bachega. Bina gine ye pata hi nahi chalta
 
 🛑 Ruk. Option C (−2/41) pe mat ruk.
 
-Ye tab aata jab neeche ke 41 pad ko 1-1 gin ke 41 le liya, ya 41/2 se bhaag karte waqt 2 ko upar chadhana bhool gaye. Neeche 41 nahi, 41/2 hai — 1 do pad ki jodi deti hai, akela sin² 1 se chhota hota hai.
+Ye tab aata jab neeche ke 41 term ko 1-1 gin ke 41 le liya, ya 41/2 se bhaag karte waqt 2 ko upar chadhana bhool gaye. Neeche 41 nahi, 41/2 hai — 1 do term ki jodi deti hai, akela sin² 1 se chhota hota hai.
 
 ---
 
@@ -49,8 +49,8 @@ Ye tab aata jab neeche ke 41 pad ko 1-1 gin ke 41 le liya, ya 41/2 se bhaag kart
 
 **Jawab: (D) −4/41** ✅
 
-✗ Agar neeche namune wali series hoti (1°, 3°, …, 89°) → 45 pad = 22 + 1/2 = 45/2 → value −4/45 — tab −4/41 galat.
+✗ Agar neeche namune wali series hoti (1°, 3°, …, 89°) → 45 term = 22 + 1/2 = 45/2 → value −4/45 — tab −4/41 galat.
 
-**Bas itna:** upar dono bracket −1, −1 → −2; neeche 41 pad = 20 jodi + sin²45° (1/2) = 41/2 → −2 ÷ 41/2 = −4/41.
+**Bas itna:** upar dono bracket −1, −1 → −2; neeche 41 term = 20 jodi + sin²45° (1/2) = 41/2 → −2 ÷ 41/2 = −4/41.
 
 KHATAM | SSC:SELECTION_2022_21#10

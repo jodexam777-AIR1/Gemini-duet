@@ -23,7 +23,7 @@ Kyun dono ko cos² me? Teesra tukda sin² me hai. Pehle do cos² ban gaye to sin
 > 32 cos²θ − 20 cos²θ = 12 cos²θ
 > 12 cos²θ + 12 sin²θ = 12 (sin²θ + cos²θ) = 12
 
-Kyun 32 − 20 pehle? Dono ek jaise pad hain (cos²). Ghatate hi 12 bacha, jo sin² ke 12 se mil gaya — tabhi 12 common nikla. Namune me ek tukda sin² aur ek cos² bana tha; yahan dono cos² bane, isliye pehle unka aapas ka hisaab.
+Kyun 32 − 20 pehle? Dono ek jaise term hain (cos²). Ghatate hi 12 bacha, jo sin² ke 12 se mil gaya — tabhi 12 common nikla. Namune me ek tukda sin² aur ek cos² bana tha; yahan dono cos² bane, isliye pehle unka aapas ka hisaab.
 
 ---
 

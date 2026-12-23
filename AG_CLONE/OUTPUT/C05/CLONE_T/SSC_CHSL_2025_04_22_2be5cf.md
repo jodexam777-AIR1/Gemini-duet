@@ -23,7 +23,7 @@ Kyun options pehle? Neeche 1 + sin x cos x ko kisi aur roop me badalne baith jaa
 
 **Yahin ruk — aage kaatna nahi.**
 
-Upar 2 sin x cos x hai, neeche ek hi sin x cos x, aur dono ke saath 1 juda hai. Bhinn me sirf poora guna-khand kat-ta hai, jod ka ek pad nahi. sin x cos x ko upar-neeche se uda diya to (1 + 2)/(1 + 1) jaisa galat jawab banta.
+Upar 2 sin x cos x hai, neeche ek hi sin x cos x, aur dono ke saath 1 juda hai. Bhinn me sirf poora guna-khand kat-ta hai, jod ka ek term nahi. sin x cos x ko upar-neeche se uda diya to (1 + 2)/(1 + 1) jaisa galat jawab banta.
 
 ---
 

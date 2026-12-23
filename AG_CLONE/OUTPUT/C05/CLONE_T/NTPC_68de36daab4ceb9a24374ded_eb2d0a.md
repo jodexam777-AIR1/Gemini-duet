@@ -6,7 +6,7 @@
 
 > cosec θ + cot θ = 1/sin θ + cos θ/sin θ = (1 + cos θ)/sin θ
 
-Kyun yahi pehle? Beech me (1 − cos θ) khada hai; (1 + cos θ) bahar aate hi (p − q)(p + q) wali jodi banti hai. Seedha guna kholte to chaar pad me ye jodi chhup jaati.
+Kyun yahi pehle? Beech me (1 − cos θ) khada hai; (1 + cos θ) bahar aate hi (p − q)(p + q) wali jodi banti hai. Seedha guna kholte to chaar term me ye jodi chhup jaati.
 
 ---
 

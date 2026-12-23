@@ -1,4 +1,4 @@
-**Namuna (CGL 2024, 5/√3 − cosec 60°) jaisa hi hai — bas yahan pehla pad 5/√3 ki jagah √2/3 hai: root upar chala gaya aur neeche saada 3 aa gaya.**
+**Namuna (CGL 2024, 5/√3 − cosec 60°) jaisa hi hai — bas yahan pehla term 5/√3 ki jagah √2/3 hai: root upar chala gaya aur neeche saada 3 aa gaya.**
 
 ---
 

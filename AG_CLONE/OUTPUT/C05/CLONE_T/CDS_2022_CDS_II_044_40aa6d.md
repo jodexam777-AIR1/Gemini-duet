@@ -33,7 +33,7 @@ Kyun pehle do jode? A + B = 90° → sin B = cos A → sin²A + sin²B = sin²A 
 
 🛑 Ruk. Tick mat kar — option C (1) namune ka jawab hai.
 
-Jisne namune ki yaad se 90° wale kone ka pad 0 rakh diya (cos 90° = 0 wala), uska 9/25 + 16/25 + 0 = 1 → option C. Galat kyun: wo cos² ka sawaal tha; yahan sin 90° = 1 hai, 0 nahi. 90° wala hissa 0 se 1 hua, isliye jawab 1 se 2.
+Jisne namune ki yaad se 90° wale kone ka term 0 rakh diya (cos 90° = 0 wala), uska 9/25 + 16/25 + 0 = 1 → option C. Galat kyun: wo cos² ka sawaal tha; yahan sin 90° = 1 hai, 0 nahi. 90° wala hissa 0 se 1 hua, isliye jawab 1 se 2.
 
 ---
 

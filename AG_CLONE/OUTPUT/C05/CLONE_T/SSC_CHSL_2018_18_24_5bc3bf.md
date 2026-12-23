@@ -25,7 +25,7 @@ B pe 90° hai, to A + C = 90°:
 > 1 = 2/2
 > 2/2 + √3/2 = (2 + √3)/2
 
-Kyun 2/2? √3/2 ke neeche 2 hai aur 1 ke neeche kuch nahi. Neeche same kiye bina upar ke pad nahi judte, aur options sab ek bhinn ke roop me hain.
+Kyun 2/2? √3/2 ke neeche 2 hai aur 1 ke neeche kuch nahi. Neeche same kiye bina upar ke term nahi judte, aur options sab ek bhinn ke roop me hain.
 
 ---
 

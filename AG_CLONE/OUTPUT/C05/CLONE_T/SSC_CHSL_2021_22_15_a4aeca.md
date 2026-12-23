@@ -1,4 +1,4 @@
-**Namuna (CGL 2024, [4/3 tan²60° + … − 3/4 cot²60°] ÷ [sin 60° cos 30° − cos 60° sin 30°]) jaisa hi hai — bas yahan pad zyada hain (upar teen, neeche chaar), 90° bhi aa gaya, aur har galat option kisi palti value se bana hai.**
+**Namuna (CGL 2024, [4/3 tan²60° + … − 3/4 cot²60°] ÷ [sin 60° cos 30° − cos 60° sin 30°]) jaisa hi hai — bas yahan term zyada hain (upar teen, neeche chaar), 90° bhi aa gaya, aur har galat option kisi palti value se bana hai.**
 
 ---
 
@@ -28,7 +28,7 @@ Kyun sab pehle likhi? Saat alag value hain, aur 30°–60° ki value aapas me pa
 
 > Value = 9 ÷ 3 = 3
 
-Kyun upar-neeche alag? Neeche do minus pad hain; sab ek saath kholte to chinh ki galti ka mauka sabse zyada wahin.
+Kyun upar-neeche alag? Neeche do minus term hain; sab ek saath kholte to chinh ki galti ka mauka sabse zyada wahin.
 
 ---
 

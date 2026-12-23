@@ -6,7 +6,7 @@
 
 tan 45° = 1. Kyun pakka? 45° pe sin aur cos barabar hain (dono 1/√2), aur tan = sin/cos, to barabar ko barabar se bhaag = 1.
 
-Namune me dono pad ke neeche pehle se √3 tha, seedha 5 − 2 ho gaya. Yahan 1 ke neeche kuch nahi, 1/√2 ke neeche √2. Neeche ek jaisa kiye bina ghatana mumkin nahi — jaldi me (1 − 1)/√2 likh diya to 0 aata, jo kisi option me hai hi nahi.
+Namune me dono term ke neeche pehle se √3 tha, seedha 5 − 2 ho gaya. Yahan 1 ke neeche kuch nahi, 1/√2 ke neeche √2. Neeche ek jaisa kiye bina ghatana mumkin nahi — jaldi me (1 − 1)/√2 likh diya to 0 aata, jo kisi option me hai hi nahi.
 
 ---
 

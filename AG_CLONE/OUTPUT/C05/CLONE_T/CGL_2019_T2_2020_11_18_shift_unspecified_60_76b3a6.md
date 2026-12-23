@@ -1,4 +1,4 @@
-**Namuna (CGL 2019 T2, x = sec 57° → x² + 2) jaisa hi hai — bas yahan x = cosec 39°, aur aakhri pad ke aage minus hai, to ek 1 kat jaata hai.**
+**Namuna (CGL 2019 T2, x = sec 57° → x² + 2) jaisa hi hai — bas yahan x = cosec 39°, aur aakhri term ke aage minus hai, to ek 1 kat jaata hai.**
 
 ---
 
@@ -10,7 +10,7 @@
 
 ---
 
-**Chaar pad:**
+**Chaar term:**
 
 > Pehla + doosra: 1/cosec²51° + sin²39° = sin²51° + sin²39° = cos²39° + sin²39° = 1
 > Teesra: tan²51° = cot²39°
@@ -41,8 +41,8 @@ Number se check: 39° pe expression ≈ 1.525, aur x² − 1 ≈ 1.525 ✓
 
 **Jawab: (B) x² − 1** ✅
 
-✗ Agar aakhri pad ke aage minus ki jagah plus hota → 1 + (x² − 1) + 1 = x² + 1 — tab x² − 1 galat.
+✗ Agar aakhri term ke aage minus ki jagah plus hota → 1 + (x² − 1) + 1 = x² + 1 — tab x² − 1 galat.
 
-**Bas itna:** 51° → 39° → pehla jod 1, tan²51° = x² − 1, aakhri pad −1 → x² − 1.
+**Bas itna:** 51° → 39° → pehla jod 1, tan²51° = x² − 1, aakhri term −1 → x² − 1.
 
 KHATAM | CGL:2019_T2_2020-11-18_shift_unspecified#60

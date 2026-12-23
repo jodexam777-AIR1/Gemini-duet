@@ -33,7 +33,7 @@ Namune ka hi knob: wahan minus tha → (3/5 − 4/5)² = 1/25; yahan plus → 49
 
 🛑 Ruk. Tick mat kar — list ka "A. 1" seedha jaal hai.
 
-Yahan sabse common galti: (sin D + cos D)² ko sin²D + cos²D samajh ke 1 likh dena. Galat kyun: (a + b)² = a² + b² + 2ab — beech ka 2 sin D cos D = 2 × 3/5 × 4/5 = 24/25 bhi judta hai. "B. 24/25" wahi akela beech ka pad hai, aur "D. 12/25" sirf sin D cos D.
+Yahan sabse common galti: (sin D + cos D)² ko sin²D + cos²D samajh ke 1 likh dena. Galat kyun: (a + b)² = a² + b² + 2ab — beech ka 2 sin D cos D = 2 × 3/5 × 4/5 = 24/25 bhi judta hai. "B. 24/25" wahi akela beech ka term hai, aur "D. 12/25" sirf sin D cos D.
 
 **Check:** 1 + 24/25 = 49/25 ✓
 

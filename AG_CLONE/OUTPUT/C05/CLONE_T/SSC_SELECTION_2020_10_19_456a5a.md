@@ -26,7 +26,7 @@ A ke saamne = BC = 20 (iske naam me A nahi), A se lagi = AB = 21.
 > Neeche: 29 + 20 + 21 = 70
 > Value = 30/70 = 3/7
 
-Kyun 29 se guna? 1 ko 29/29 likhte hi har pad ka neeche same 29 ho jaata hai, aur bhinn ke andar ki bhinn hat ke sirf bhujaon ka jod-ghata bachta hai. Ye na karte to upar aur neeche dono me alag LCM ka hisaab chalta.
+Kyun 29 se guna? 1 ko 29/29 likhte hi har term ka neeche same 29 ho jaata hai, aur bhinn ke andar ki bhinn hat ke sirf bhujaon ka jod-ghata bachta hai. Ye na karte to upar aur neeche dono me alag LCM ka hisaab chalta.
 
 ---
 

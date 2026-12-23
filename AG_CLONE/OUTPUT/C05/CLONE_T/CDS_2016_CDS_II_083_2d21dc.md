@@ -1,8 +1,8 @@
-**Namuna (CGL 2024, 3 sin 58°/5 cos 32° + 2 cos 62°/5 sin 28° = 1) jaisa hi hai — bas yahan teen statement hain, har ek me 2–3 jodi wale pad, + aur − dono nishaan, aur do pad guna (cosec, sec) ke roop me chhupe hain.**
+**Namuna (CGL 2024, 3 sin 58°/5 cos 32° + 2 cos 62°/5 sin 28° = 1) jaisa hi hai — bas yahan teen statement hain, har ek me 2–3 jodi wale term, + aur − dono nishaan, aur do term guna (cosec, sec) ke roop me chhupe hain.**
 
 ---
 
-**Sawaal ki sabse zaroori baat: har pad me do ajeeb angle, aur unka jod 90°.**
+**Sawaal ki sabse zaroori baat: har term me do ajeeb angle, aur unka jod 90°.**
 
 Pehle saari jodi parkh, phir hisaab:
 
@@ -10,7 +10,7 @@ Pehle saari jodi parkh, phir hisaab:
 > 35 + 55 = 90, 11 + 79 = 90, 28 + 62 = 90
 > 80 + 10 = 90, 59 + 31 = 90
 
-Kyun pehle jodi? In angle ki table value nahi hai; ek bhi jodi 90° na hoti to wo pad 1 nahi banta aur statement wahin fail. Jodi pakki ho gayi to har pad ka hisaab ek line ka.
+Kyun pehle jodi? In angle ki table value nahi hai; ek bhi jodi 90° na hoti to wo term 1 nahi banta aur statement wahin fail. Jodi pakki ho gayi to har term ka hisaab ek line ka.
 
 ---
 
@@ -34,7 +34,7 @@ Kyun pehle jodi? In angle ki table value nahi hai; ek bhi jodi 90° na hoti to w
 > sin 59° · sec 31° = sin 59°/cos 31° = 1
 > 1 − 1 = 0 ✓
 
-Kyun cosec aur sec ko bhaag me likha? cos 28° · cosec 62° guna dikhta hai, bhinn nahi. cosec 62° = 1/sin 62° likhte hi wahi "cos upar, sin neeche, jod 90°" wali bhinn ban gayi. Ye na karte to lagta ye pad alag type ka hai aur statement 2 pe atak jaate.
+Kyun cosec aur sec ko bhaag me likha? cos 28° · cosec 62° guna dikhta hai, bhinn nahi. cosec 62° = 1/sin 62° likhte hi wahi "cos upar, sin neeche, jod 90°" wali bhinn ban gayi. Ye na karte to lagta ye term alag type ka hai aur statement 2 pe atak jaate.
 
 ---
 

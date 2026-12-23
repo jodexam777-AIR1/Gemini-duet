@@ -1,4 +1,4 @@
-**Namuna (CGL 2024, [chaar pad] ÷ [sin 60° cos 30° − cos 60° sin 30°]) jaisa hi hai — bas yahan upar teen pad aur neeche teen pad, dono me sirf square wali value, aur aakhir me bhinn ÷ bhinn.**
+**Namuna (CGL 2024, [chaar term] ÷ [sin 60° cos 30° − cos 60° sin 30°]) jaisa hi hai — bas yahan upar teen term aur neeche teen term, dono me sirf square wali value, aur aakhir me bhinn ÷ bhinn.**
 
 ---
 
@@ -22,7 +22,7 @@ Kyun seedha square? sec 30° = 2/√3 daal ke baad me square karte to √3 beech
 > 3 − 1/4 − 1/2
 > = (12 − 1 − 2)/4 = 9/4
 
-🛑 Ruk. Tick mat kar — option D (67/24) yahin se banta hai. sin²30° pe square bhool ke sin 30° = 1/2 le liya to neeche 3 − 1/2 − 1/2 = 2 aur jawab 67/12 ÷ 2 = 67/24. Galat kyun: sin²30° = (1/2)² = 1/4. Yahi D cos²45° pe square bhoolne se bhi aata hai (cos²45° ko 3/4 likh diya → 3 − 1/4 − 3/4 = 2) — neeche ka har pad square ke saath likho.
+🛑 Ruk. Tick mat kar — option D (67/24) yahin se banta hai. sin²30° pe square bhool ke sin 30° = 1/2 le liya to neeche 3 − 1/2 − 1/2 = 2 aur jawab 67/12 ÷ 2 = 67/24. Galat kyun: sin²30° = (1/2)² = 1/4. Yahi D cos²45° pe square bhoolne se bhi aata hai (cos²45° ko 3/4 likh diya → 3 − 1/4 − 3/4 = 2) — neeche ka har term square ke saath likho.
 
 ---
 

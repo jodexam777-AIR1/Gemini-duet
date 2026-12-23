@@ -1,8 +1,8 @@
-**Namuna (CGL 2023, chaar square ratio ka jod-ghatao) jaisa hi hai — bas yahan teen pad, sab plus, aur aakhri pad 15 tan 45° bina square ke.**
+**Namuna (CGL 2023, chaar square ratio ka jod-ghatao) jaisa hi hai — bas yahan teen term, sab plus, aur aakhri term 15 tan 45° bina square ke.**
 
 ---
 
-**Sabse zaroori baat: square do pad pe hai (sec²45°, sin²30°), tan 45° pe nahi.**
+**Sabse zaroori baat: square do term pe hai (sec²45°, sin²30°), tan 45° pe nahi.**
 
 > sec 45° = 1/cos 45° = √2 → sec²45° = (√2)² = 2
 > sin 30° = 1/2 → sin²30° = (1/2)² = 1/4
@@ -23,7 +23,7 @@ sec²45° = 2 bina root ke pakka karna ho to isi sawaal ka tan 45° = 1 kaam aat
 
 Option D.
 
-Namune me minus the aur fraction ki jodi banani padi thi; yahan sab plus aur har pad poora number ban gaya — jodi banane ke liye kuch bacha hi nahi, seedha jod.
+Namune me minus the aur fraction ki jodi banani padi thi; yahan sab plus aur har term poora number ban gaya — jodi banane ke liye kuch bacha hi nahi, seedha jod.
 
 ---
 

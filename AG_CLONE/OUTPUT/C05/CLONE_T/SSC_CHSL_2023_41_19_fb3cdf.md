@@ -1,4 +1,4 @@
-**Namuna (CGL 2023, sin 30° + cos 30° + tan 30°) jaisa hi hai — bas yahan paanch pad hain, beech me ek minus hai, aur 0° aur 90° wali value bhi aa gayi.**
+**Namuna (CGL 2023, sin 30° + cos 30° + tan 30°) jaisa hi hai — bas yahan paanch term hain, beech me ek minus hai, aur 0° aur 90° wali value bhi aa gayi.**
 
 ---
 
@@ -23,13 +23,13 @@ Kyun cot 90° ko cos/sin se? tan 90° defined hi nahi, to "cot = 1/tan" se 90° 
 > 1 + √3/2 − 1 + 2/√3 + 0
 > = √3/2 + 2/√3
 
-Kyun pehle 1 − 1? Paanch pad ka LCM lene ki jagah do hi pad bache. Paanchon ko ek saath jodte to hisaab phailta aur galti ka mauka badhta.
+Kyun pehle 1 − 1? Paanch term ka LCM lene ki jagah do hi term bache. Paanchon ko ek saath jodte to hisaab phailta aur galti ka mauka badhta.
 
 ---
 
-**Ab do pad — namune wala hi kaam: option ka roop dekh.**
+**Ab do term — namune wala hi kaam: option ka roop dekh.**
 
-Options ke neeche 6√3, 6 ya 2√3 hain. Hamare do pad ke neeche 2 aur √3 hain, to sahi roop 2√3 wala hi hoga.
+Options ke neeche 6√3, 6 ya 2√3 hain. Hamare do term ke neeche 2 aur √3 hain, to sahi roop 2√3 wala hi hoga.
 
 > √3/2 = (√3 × √3)/(2√3) = 3/(2√3)
 > 2/√3 = (2 × 2)/(2√3) = 4/(2√3)
@@ -41,7 +41,7 @@ Rationalize kyun nahi kiya? 7√3/6 kisi option jaisa dikhta hi nahi — phir ha
 
 🛑 Ruk. Upar 7 dekh ke A ya C pe tick mat kar.
 
-A 7/(6√3) aur C 7/6 dono me upar 7 hi hai — farak sirf neeche ka. Neeche wahi aata hai jo padon ke neeche the: 2 aur √3, yaani 2√3. 6√3 ya akela 6 un do se banta hi nahi. A to sahi jawab ka theek tihaai hai (neeche 3 guna bada).
+A 7/(6√3) aur C 7/6 dono me upar 7 hi hai — farak sirf neeche ka. Neeche wahi aata hai jo terms ke neeche the: 2 aur √3, yaani 2√3. 6√3 ya akela 6 un do se banta hi nahi. A to sahi jawab ka theek tihaai hai (neeche 3 guna bada).
 
 ---
 

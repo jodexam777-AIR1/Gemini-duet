@@ -12,7 +12,7 @@ Is range me saare ratio positive — aage cos θ ka minus root isi se katega, au
 
 > 2 sin²θ + 7 cos²θ = 13/4
 
-Kyun pehle bhaag? 4 bahar rehte hue tod-jod karte to har pad ke saath 4 ka guna ghasitna padta (8 + 20 cos²θ = 13). Bhaag se seedha namune jaisa roop bacha.
+Kyun pehle bhaag? 4 bahar rehte hue tod-jod karte to har term ke saath 4 ka guna ghasitna padta (8 + 20 cos²θ = 13). Bhaag se seedha namune jaisa roop bacha.
 
 ---
 

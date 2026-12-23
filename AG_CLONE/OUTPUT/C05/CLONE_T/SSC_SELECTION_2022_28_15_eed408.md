@@ -20,7 +20,7 @@ Khud jaanch: cos²45° = 1/2 aur sec²45° = 2 — ulte ratio ka square bhi ulta
 
 > 4 × 1/2 + 4 = 2 + 4 = 6
 
-Kyun pehle guna, phir jod? sec²60° cos²45° ek hi pad hai (guna), cosec²30° alag pad (jod). Pehle jod kar diya to 4 × (1/2 + 4) = 18 aata — kisi option me nahi.
+Kyun pehle guna, phir jod? sec²60° cos²45° ek hi term hai (guna), cosec²30° alag term (jod). Pehle jod kar diya to 4 × (1/2 + 4) = 18 aata — kisi option me nahi.
 
 **Neeche:**
 
@@ -35,7 +35,7 @@ tan 45° pe square nahi hai — par 1 ka square bhi 1, to yahan farak nahi padta
 
 ---
 
-🎯 Kamzori: har pad ya to square hai (4, 1/2, 4, 2) ya 1 — √3 kahin se aa hi nahi sakta → A, B (√3 wale) kate; upar-neeche dono positive (neeche 2 − 1) → D (−6) kata → sirf C (~8 sec). Kab fail ✗: neeche tan 45° ki jagah tan 60° (√3, bina square) hota → neeche 2 − √3 → jawab 6(2 + √3), √3 wala.
+🎯 Kamzori: har term ya to square hai (4, 1/2, 4, 2) ya 1 — √3 kahin se aa hi nahi sakta → A, B (√3 wale) kate; upar-neeche dono positive (neeche 2 − 1) → D (−6) kata → sirf C (~8 sec). Kab fail ✗: neeche tan 45° ki jagah tan 60° (√3, bina square) hota → neeche 2 − √3 → jawab 6(2 + √3), √3 wala.
 
 **Jawab: (C) 6** ✅
 

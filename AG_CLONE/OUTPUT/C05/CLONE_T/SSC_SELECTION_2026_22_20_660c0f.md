@@ -1,4 +1,4 @@
-**Namuna (CDS 2023, bhinn + 4 tan 13° tan 37° tan 53° tan 77° = 5) jaisa hi hai — bas yahan bhinn nahi, seedha teen tukdon ka jod hai, aur tan ki ladi me sirf do pad hain, aage koi gunak nahi.**
+**Namuna (CDS 2023, bhinn + 4 tan 13° tan 37° tan 53° tan 77° = 5) jaisa hi hai — bas yahan bhinn nahi, seedha teen tukdon ka jod hai, aur tan ki ladi me sirf do term hain, aage koi gunak nahi.**
 
 ---
 

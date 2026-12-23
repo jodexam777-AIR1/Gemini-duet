@@ -2,21 +2,21 @@
 
 ---
 
-**Sawaal todo: cos 1° × cos 2° × … × cos 177° × cos 178° × cos 179° — guna, 179 pad.**
+**Sawaal todo: cos 1° × cos 2° × … × cos 177° × cos 178° × cos 179° — guna, 179 term.**
 
-cos 1°, cos 2° … ki value table me nahi. 179 value ka guna karne baitha to wahin khatam. Isliye pehla kaam: series me koi 0 wala pad to nahi baitha?
+cos 1°, cos 2° … ki value table me nahi. 179 value ka guna karne baitha to wahin khatam. Isliye pehla kaam: series me koi 0 wala term to nahi baitha?
 
 ---
 
 **cos 90° series me pakka hai — kyun?**
 
-Angle 1° se shuru hokar 1-1° badhte hue 179° tak jaate hain. 90 ek poora number hai jo 1 aur 179 ke beech aata hai, to wo chhoot hi nahi sakta. Wahi beech wala pad bhi hai:
+Angle 1° se shuru hokar 1-1° badhte hue 179° tak jaate hain. 90 ek poora number hai jo 1 aur 179 ke beech aata hai, to wo chhoot hi nahi sakta. Wahi beech wala term bhi hai:
 
 > (1 + 179)/2 = 90 → cos 90° = 0
 
-Namune me cos 90° aakhri pad tha, aankh ke saamne. Yahan "…" ke andar chhupa hai — upar sirf cos 1°, 2°, 3° aur 177°, 178°, 179° dikhte hain, isliye dhoondhna padta hai.
+Namune me cos 90° aakhri term tha, aankh ke saamne. Yahan "…" ke andar chhupa hai — upar sirf cos 1°, 2°, 3° aur 177°, 178°, 179° dikhte hain, isliye dhoondhna padta hai.
 
-> Guna me ek pad 0 → poora guna 0
+> Guna me ek term 0 → poora guna 0
 > Jawab = 0
 
 ---
@@ -27,12 +27,12 @@ Yahan sabse common galti: tan 1° … tan 89° wala sawaal yaad aaya aur cos me 
 
 ---
 
-🎯 Kamzori: har cos ka maan (sign chhod ke) 1 se bada nahi, aur 1° se 179° me koi pad ±1 bhi nahi; guna me cos 60° = 1/2 baitha hai jise baaki 1 se chhote number gun rahe hain → poore guna ka maan 1/2 se chhota hi hoga → B (1), C (≈ 0.71), D (0.5) kate (~5 sec). Kab fail ✗: jab options me 0 ke alawa koi aur bahut chhota number bhi ho.
+🎯 Kamzori: har cos ka maan (sign chhod ke) 1 se bada nahi, aur 1° se 179° me koi term ±1 bhi nahi; guna me cos 60° = 1/2 baitha hai jise baaki 1 se chhote number gun rahe hain → poore guna ka maan 1/2 se chhota hi hoga → B (1), C (≈ 0.71), D (0.5) kate (~5 sec). Kab fail ✗: jab options me 0 ke alawa koi aur bahut chhota number bhi ho.
 
 **Jawab: (A) 0** ✅
 
-✗ Agar series cos 1° … cos 89° tak hi hoti → 90° aata hi nahi, koi pad 0 nahi, saare positive → guna ≈ 1.5 × 10⁻²⁶, chhota par 0 se bada → tab 0 galat.
+✗ Agar series cos 1° … cos 89° tak hi hoti → 90° aata hi nahi, koi term 0 nahi, saare positive → guna ≈ 1.5 × 10⁻²⁶, chhota par 0 se bada → tab 0 galat.
 
-**Bas itna:** 1° se 179° ki cos series me beech ka pad cos 90° = 0 chhupa hai → guna 0; cos ki jodi tan jaisi 1 nahi banti.
+**Bas itna:** 1° se 179° ki cos series me beech ka term cos 90° = 0 chhupa hai → guna 0; cos ki jodi tan jaisi 1 nahi banti.
 
 KHATAM | SSC:SELECTION_2023_07#21

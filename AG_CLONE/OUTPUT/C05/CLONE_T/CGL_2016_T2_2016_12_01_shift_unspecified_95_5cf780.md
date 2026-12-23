@@ -4,7 +4,7 @@
 
 **Sabse zaroori baat: pul jodi ke hisaab se chuno.**
 
-Pad cot θ aur cosec θ hain, to 1 = cosec²θ − cot²θ (1 + cot²θ = cosec²θ se). sec²θ − tan²θ yahan bekaar — wo cot-cosec ke saath koi common factor nahi nikaalta.
+Term cot θ aur cosec θ hain, to 1 = cosec²θ − cot²θ (1 + cot²θ = cosec²θ se). sec²θ − tan²θ yahan bekaar — wo cot-cosec ke saath koi common factor nahi nikaalta.
 
 > 1 = (cosec θ + cot θ)(cosec θ − cot θ)
 
@@ -15,9 +15,9 @@ Pad cot θ aur cosec θ hain, to 1 = cosec²θ − cot²θ (1 + cot²θ = cosec�
 > Upar = (cosec θ + cot θ) − (cosec θ + cot θ)(cosec θ − cot θ)
 > = (cosec θ + cot θ)(1 − cosec θ + cot θ)
 
-Neeche: cot θ − cosec θ + 1 — wahi teen pad, kram alag → kat gaya.
+Neeche: cot θ − cosec θ + 1 — wahi teen term, kram alag → kat gaya.
 
-Kyun ye chaal, sin-cos kyun nahi? sin-cos me kholte to (cos θ + 1 − sin θ)/(cos θ − 1 + sin θ) banta — ek bhi pad nahi katta, phir rationalise ka lamba guna. 1 todne se bracket seedha kat gaya.
+Kyun ye chaal, sin-cos kyun nahi? sin-cos me kholte to (cos θ + 1 − sin θ)/(cos θ − 1 + sin θ) banta — ek bhi term nahi katta, phir rationalise ka lamba guna. 1 todne se bracket seedha kat gaya.
 
 > Value = cosec θ + cot θ = 1/sin θ + cos θ/sin θ = (1 + cos θ)/sin θ
 

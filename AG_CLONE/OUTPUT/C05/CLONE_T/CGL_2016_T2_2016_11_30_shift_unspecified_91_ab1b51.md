@@ -30,7 +30,7 @@ k wale: 8 × 3 = 24 aur 12 × 2 = 24 — barabar, isliye kat gaye. Gunank 8 : 12
 
 D (4): 12 − 8 kar diya, yaani ulta ghataya. Minus doosre bracket (12 wale) ke saath hai, isliye 8 − 12. A (20): minus ko plus padh ke 8 + 12 jod diya.
 
-Aur namune ka 0 yahan nahi aayega — wahan aakhri "+ 1" ne −1 ko 0 banaya tha, yahan koi aakhri pad hai hi nahi.
+Aur namune ka 0 yahan nahi aayega — wahan aakhri "+ 1" ne −1 ko 0 banaya tha, yahan koi aakhri term hai hi nahi.
 
 ---
 

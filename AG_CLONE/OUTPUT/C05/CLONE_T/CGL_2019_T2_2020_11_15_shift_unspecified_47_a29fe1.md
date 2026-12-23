@@ -1,4 +1,4 @@
-**Namuna (CGL 2022, sec 3θ = cosec(4θ − 15°) → tan 3θ) jaisa hi hai — bas yahan jodi sin–cos hai, angle 3A aur (30° − A) hain, aur poocha teen pad ka expression jisme do pad aapas me kat jaate hain.**
+**Namuna (CGL 2022, sec 3θ = cosec(4θ − 15°) → tan 3θ) jaisa hi hai — bas yahan jodi sin–cos hai, angle 3A aur (30° − A) hain, aur poocha teen term ka expression jisme do term aapas me kat jaate hain.**
 
 ---
 
@@ -25,17 +25,17 @@ Ye rishta sach kyun hai? Right triangle me ek acute angle ke bagal wali bhuja do
 > cot²A = cot²30° = (√3)² = 3
 > 4 + 3 − 3 = 4
 
-tan²60° aur cot²30° barabar kyun aaye? 2A + A = 60° + 30° = 90° — phir wahi jodi! tan 2A = cot A, to dono pad kat jaate hain aur bachta sirf 2 cosec A. Ye dikh jaaye to hisaab 5 sec ka.
+tan²60° aur cot²30° barabar kyun aaye? 2A + A = 60° + 30° = 90° — phir wahi jodi! tan 2A = cot A, to dono term kat jaate hain aur bachta sirf 2 cosec A. Ye dikh jaaye to hisaab 5 sec ka.
 
 ---
 
 🛑 Ruk. tan²2A me angle 2A = 60° hai, A = 30° nahi.
 
-Galti se tan²30° = 1/3 le liya to 4 + 1/3 − 3 = 4/3 — kisi option me nahi, aur tu atak jaata. Har pad ka apna angle: cosec A → 30°, tan 2A → 60°, cot A → 30°.
+Galti se tan²30° = 1/3 le liya to 4 + 1/3 − 3 = 4/3 — kisi option me nahi, aur tu atak jaata. Har term ka apna angle: cosec A → 30°, tan 2A → 60°, cot A → 30°.
 
 **Jawab: (C) 4** ✅
 
-✗ Agar poocha 2 cosec A + tan²2A + cot²A (beech me plus) hota → 4 + 3 + 3 = 10, 4 nahi — tab pad katte nahi.
+✗ Agar poocha 2 cosec A + tan²2A + cot²A (beech me plus) hota → 4 + 3 + 3 = 10, 4 nahi — tab term katte nahi.
 
 **Bas itna:** 3A + 30° − A = 90° → A = 30° → 2 cosec 30° = 4, aur tan²60° − cot²30° = 0 (2A + A = 90° wali jodi) → 4.
 

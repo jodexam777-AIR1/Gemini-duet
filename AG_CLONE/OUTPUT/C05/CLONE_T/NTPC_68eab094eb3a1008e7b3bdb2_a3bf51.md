@@ -6,7 +6,7 @@ Pehle ek shabd: csc A = cosec A hi hai, bas chhota naam. Dono ek hi ratio.
 
 **Sawaal ki sabse zaroori baat: upar aur neeche dono me ek-ek a² − b² wali jodi chhupi hai — alag-alag kaato, phir bhaag.**
 
-Kyun alag-alag? Poora ek saath sin-cos me kholte to upar-neeche ke pad ek badi bhinn me mil jaate aur jodi aankh se chhup jaati.
+Kyun alag-alag? Poora ek saath sin-cos me kholte to upar-neeche ke term ek badi bhinn me mil jaate aur jodi aankh se chhup jaati.
 
 ---
 

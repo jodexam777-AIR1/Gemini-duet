@@ -37,21 +37,21 @@ Kyun 9/4 aur 1/4 pehle? Dono ka neeche 4 — ghatate hi poora 2 ban gaya. Warna 
 
 ---
 
-**Namune se seedha milaan — sirf ek pad badla.**
+**Namune se seedha milaan — sirf ek term badla.**
 
-sin²60° = cos²30° = 3/4, cosec²60° = sec²30° = 4/3, tan²30° = cot²60° = 1/3 — beech ke do aur aakhri pad hubahu namune wale hain. Sirf pehla pad badla: namune me tan²45° = 1 se 4/3, yahan cot²30° = 3 se 4. To 2/3 + (4 − 4/3) = 2/3 + 8/3 = 10/3 ✓
+sin²60° = cos²30° = 3/4, cosec²60° = sec²30° = 4/3, tan²30° = cot²60° = 1/3 — beech ke do aur aakhri term hubahu namune wale hain. Sirf pehla term badla: namune me tan²45° = 1 se 4/3, yahan cot²30° = 3 se 4. To 2/3 + (4 − 4/3) = 2/3 + 8/3 = 10/3 ✓
 
 ---
 
 🛑 Ruk. tan²30° aur cot²30° ki adla-badli se option C (4/3) aata hai.
 
-Aakhri pad me tan²30° ki jagah 3 rakh diya to (3/4) × 3 = 9/4, jo beech wale 9/4 ko poora kaat deta hai: 4 + 9/4 − 8/3 − 9/4 = 4/3. Galat kyun: 30° pe tan chhota (1/√3), cot bada (√3) — square me 1/3 aur 3.
+Aakhri term me tan²30° ki jagah 3 rakh diya to (3/4) × 3 = 9/4, jo beech wale 9/4 ko poora kaat deta hai: 4 + 9/4 − 8/3 − 9/4 = 4/3. Galat kyun: 30° pe tan chhota (1/√3), cot bada (√3) — square me 1/3 aur 3.
 
 Option B (14/3): 2 × 4/3 me 2 se guna bhool gaye to 6 − 4/3 = 14/3.
 
 **Jawab: (D) 10/3** ✅
 
-✗ Agar pehla pad (4/3) tan²30° hota → 4/9 + 2 − 8/3 = −2/9, tab 10/3 galat aur jawab minus me.
+✗ Agar pehla term (4/3) tan²30° hota → 4/9 + 2 − 8/3 = −2/9, tab 10/3 galat aur jawab minus me.
 
 **Bas itna:** square value seedhe (3, 3/4, 4/3, 1/3) → gunak laga → 9/4 − 1/4 = 2 → 6 − 8/3 = 10/3.
 

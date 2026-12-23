@@ -1,4 +1,4 @@
-**Namuna (CGL 2024, 5/√3 − cosec 60°) jaisa hi hai — bas yahan table value cot 30° hai aur ghatav ki jagah jod; neeche phir √3, aur jawab ulta namune ka pehla pad (5/√3) ban jaata hai.**
+**Namuna (CGL 2024, 5/√3 − cosec 60°) jaisa hi hai — bas yahan table value cot 30° hai aur ghatav ki jagah jod; neeche phir √3, aur jawab ulta namune ka pehla term (5/√3) ban jaata hai.**
 
 ---
 
