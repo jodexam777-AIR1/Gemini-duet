@@ -3,7 +3,7 @@
 - **Chunav:** batch 041–094 ke `task.json` ki 648 file, sorted list, `random.seed(2312)`, `random.sample(list, 15)`.
 - **Jaanch:** har sawaal `input.jsonl` se python (sympy/math) me dobara hal, chaaron option, aur file me likhi har value, angle, ✗ case aur 🎯 value.
 - **✅** = jawab aur likhi baatein sahi. **❌** = koi likhi baat python se galat nikli. **⚠** = chhoti dheel, galti me nahi gini.
-- Roman script, analogy nahi, `Jawab:` = key, aakhri line `KHATAM`: saari jaanchi hui file me theek. Koi explanation file nahi badli.
+- Roman script, analogy nahi, `Jawab:` = key, aakhri line `KHATAM`: saari jaanchi hui file me theek. Bade kadmon ka kyun har file me hai; galat kyun sirf file 1 aur 13 me nikla. Koi explanation file nahi badli.
 
 | # | file | batch, key | faisla |
 |---|---|---|---|
@@ -19,7 +19,7 @@
 | 10 | SSC_CHSL_2018_49_24_e36f75.md | 049, D | ✅ sahi: 1/2 + 1/3 = 5/6; A, B, C = 1.87, 2.28, 2.73 teeno 1.33 se bade; galat raasta aur ✗ case (3√3 + 2)/6 ≈ 1.20 sahi. |
 | 11 | SSC_CPO_2019_07_46_9f6c70.md | 044, C | ✅ sahi: 1 + 1 = 2; bina square 3.73, cot 60° = √3 lene pe 10, minus wala case 0, sab sahi. ⚠ Line 37 me shabd bigda hai: "ulta term jaata" ki jagah "ulta pad jaata" (gir jaata) hona chahiye, "pad → term" badalne me toota lagta hai. |
 | 12 | SSC_CHSL_2023_42_03_c29250.md | 087, D | ✅ sahi: identity har angle pe 1; 60° ka saboot, 2 × 2 = 4 wala jaal aur ✗ case (cosec²B: 45° pe 2, 30° pe 4) sahi. |
-| 13 | CGL26_05_Oct_S1_Q556_07e02e.md | 059, D | ❌ **Jawab (D) sahi, par line 17 ka kyun galat:** "x acute hai isliye tan same → angle same wahin pakka hai". Python: x = 75° bhi acute hai aur chalta hai, tan 75° = 3.732 = cot(3 × 75° − 30°) = cot 195°. Doosra angle 120° − 3x wahan −105° ban jaata hai, acute nahi rehta. Sahi baat: 3x − 30° ko bhi acute maanna padta hai; 30° isliye tay hai ki 75° option me nahi. |
+| 13 | CGL26_05_Oct_S1_Q556_07e02e.md | 059, D | ❌ **Jawab (D) sahi, par line 17 ka kyun galat:** "0° se 90° ke beech tan har angle pe alag value deta hai, isliye 'tan same → angle same' wahin pakka hai". Python: x = 75° bhi acute hai aur chalta hai, tan 75° = 3.732 = cot(3 × 75° − 30°) = cot 195°. Doosra angle 120° − 3x wahan −105° ban jaata hai, acute nahi rehta. Sahi baat: 3x − 30° ko bhi acute maanna padta hai; 30° isliye tay hai ki 75° option me nahi. |
 | 14 | SSC_CHSL_2025_10_05_5cb85a.md | 079, B | ✅ sahi: sin²20° + cos²20° + 2 = 3; ✗ case tan 15° tan 65° ≈ 0.57, kul ≈ 2.15 sahi; namune ki value 3 bhi sahi. |
 | 15 | CGL_2018_T2_2019_09_13_shift_unspecified_06_e5288f.md | 081, D | ✅ sahi: identity 2; 45° pe option C bhi 2, 30° pe A, B, C = −2, √3/4, 2.31; ✗ case 2 cot θ sahi. ⚠ Line 18 "9 term… kuch dikhta hi nahi" bada-chadha hai: kholne pe sec, cosec kat ke 2 + tan θ + cot θ − sec θ cosec θ = 2 bachta hai. |
 
