@@ -7,7 +7,7 @@ Isme do baatein hain:
 - Dekha kya ja raha hai? Doosre tower ka TOP — uska base nahi.
 
 Baaki shabd:
-- "from this tower" → 300 m wale tower ke top se. Neeche dekhna term raha hai, yaani doosra tower chhota hai — wahi "smaller tower".
+- "from this tower" → 300 m wale tower ke top se. Neeche dekhna pad raha hai, yaani doosra tower chhota hai — wahi "smaller tower".
 - "horizontal distance between the bases" → dono tower ke base ke beech zameen ki doori = 120 m.
 - "height ... of the smaller tower" → chhote tower ki apni poori unchai, zameen se uske top tak.
 
