@@ -8,7 +8,7 @@ Matlab: aisi equation chahiye jisme sirf x aur y hon, θ bilkul nahi. To humara 
 
 ---
 
-**Pehle x aur y ko ek-ek pad me la.**
+**Pehle x aur y ko ek-ek term me la.**
 
 x = cosec θ − sin θ = 1/sin θ − sin θ = (1 − sin²θ)/sin θ
 
@@ -18,7 +18,7 @@ y = sec θ − cos θ = 1/cos θ − cos θ = (1 − cos²θ)/cos θ
 
 y = sin²θ/cos θ
 
-Kyun ye pehle kiya? Abhi x ek **ghatav** hai (cosec − sin). Ghatav ko square karo to beech me −2 cosec θ sin θ jaisa pad aata hai, aur cheezein phailti jaati hain. Ek pad (cos²θ/sin θ) bana diya to ab sirf **guna-bhaag** hai — aur guna-bhaag me sin, cos aapas me kat sakte hain.
+Kyun ye pehle kiya? Abhi x ek **ghatav** hai (cosec − sin). Ghatav ko square karo to beech me −2 cosec θ sin θ jaisa term aata hai, aur cheezein phailti jaati hain. Ek term (cos²θ/sin θ) bana diya to ab sirf **guna-bhaag** hai — aur guna-bhaag me sin, cos aapas me kat sakte hain.
 
 ---
 
@@ -84,7 +84,7 @@ Sahi pakda. Dhyan de — x² + y² ke neeche **wahi k** aaya jo x²y² hai. Ye s
 
 **Jawab: (B) x²y²(x² + y² + 3) = 1** ✅
 
-✗ Agar x = cosec θ − sin θ ko seedha square karke chalte (x² = cosec²θ − 2 + sin²θ) → teen pad, y² me bhi teen, aur θ kahin nahi katta — ulajh ke reh jaate.
+✗ Agar x = cosec θ − sin θ ko seedha square karke chalte (x² = cosec²θ − 2 + sin²θ) → teen term, y² me bhi teen, aur θ kahin nahi katta — ulajh ke reh jaate.
 
 **Bas itna:** x = cos²θ/sin θ, y = sin²θ/cos θ → x²y² = sin²θcos²θ = k, x² + y² = (1 − 3k)/k → k se guna, 3k jodo → x²y²(x² + y² + 3) = 1.
 KHATAM | CGL:2016_T2_2017-01-12_shift_unspecified#92

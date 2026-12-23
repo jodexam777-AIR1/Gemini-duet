@@ -52,9 +52,9 @@ Agar kaatna hi hai to pehle sabko ek jagah la: upar 0, neeche 2 cos 25° → 0.
 
 Farak: wahan neeche bhi ghatav hai. Jodi lagao → sin 75° = cos 15°, sin 15° = cos 75° → upar = cos 15° − cos 75° = poora neeche wala → bhinn = 1.
 
-Yahan upar ghatav ke dono pad **barabar** ho gaye (dono cos 25°) → upar 0. Neeche jod hai → 0 nahi. Isliye jawab 0.
+Yahan upar ghatav ke dono term **barabar** ho gaye (dono cos 25°) → upar 0. Neeche jod hai → 0 nahi. Isliye jawab 0.
 
-Niyam: jodi lagane ke baad dekh — upar ke dono pad barabar hue (to 0), ya upar poora neeche jaisa bana (to 1).
+Niyam: jodi lagane ke baad dekh — upar ke dono term barabar hue (to 0), ya upar poora neeche jaisa bana (to 1).
 
 ---
 
@@ -62,5 +62,5 @@ Niyam: jodi lagane ke baad dekh — upar ke dono pad barabar hue (to 0), ya upar
 
 ✗ Agar sin 65° ki jagah sin 25° hota → 25° + 25° = 50°, jodi toot gayi; upar cos 25° − sin 25° zero nahi — 0 galat.
 
-**Bas itna:** a + b = 90° dikhe to sin b = cos a; upar ghatav me dono pad barabar → upar 0 → jawab 0 (bas neeche 0 na ho).
+**Bas itna:** a + b = 90° dikhe to sin b = cos a; upar ghatav me dono term barabar → upar 0 → jawab 0 (bas neeche 0 na ho).
 KHATAM | SSC:SELECTION_2024_11#05

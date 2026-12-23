@@ -1,4 +1,4 @@
-**CDS 2024 (II) · Q12 — do square ka jod, aur beech ka pad gaayab.**
+**CDS 2024 (II) · Q12 — do square ka jod, aur beech ka term gaayab.**
 
 Sawaal ko tod. Do bracket hain, dono ka square, aur unka jod. Ab options dekh: chaaron options **guna** hain (tan²α tan²β, sec²α sec²β …) — koi jod-ghatav nahi.
 
@@ -22,11 +22,11 @@ Sawaal ban gaya: (1 + ab)² + (a − b)²
 
 Jod: 1 + a² + b² + a²b²
 
-**+2ab aur −2ab kat gaye.** Ye sawaal ki chaabi hai — examiner ne jaan-boojh ke ek bracket me +ab aur doosre me −ab wala beech ka pad banaya, taaki jodte hi gaayab ho jaaye. Beech ka pad bachta to kabhi saaf guna nahi banta.
+**+2ab aur −2ab kat gaye.** Ye sawaal ki chaabi hai — examiner ne jaan-boojh ke ek bracket me +ab aur doosre me −ab wala beech ka term banaya, taaki jodte hi gaayab ho jaaye. Beech ka term bachta to kabhi saaf guna nahi banta.
 
 ---
 
-**Ab chaar pad, aur option me ek guna. Group kar.**
+**Ab chaar term, aur option me ek guna. Group kar.**
 
 1 + a² + b² + a²b²
 
@@ -36,7 +36,7 @@ Jod: 1 + a² + b² + a²b²
 
 Kyun ye grouping? 1 aur a² ko saath rakha, b² aur a²b² ko saath. Doosre jode se b² common nikla, aur andar theek wahi (1 + a²) bacha jo pehle jode me tha — isliye poora common nikal gaya. (Ulti grouping (1 + b²) + a²(1 + b²) bhi yahi deti.)
 
-🛑 Ruk. Yahin log 1 + tan²α + tan²β + tan²α tan²β pe atak ke option A (tan²α tan²β) pe haath maar dete hain, kyunki wo pad dikh raha hai. Par wo chaar me se sirf ek pad hai — baaki teen kahan gaye? Factor karna hi padega.
+🛑 Ruk. Yahin log 1 + tan²α + tan²β + tan²α tan²β pe atak ke option A (tan²α tan²β) pe haath maar dete hain, kyunki wo term dikh raha hai. Par wo chaar me se sirf ek term hai — baaki teen kahan gaye? Factor karna hi padega.
 
 ---
 
@@ -72,7 +72,7 @@ Options: A = 1 × 1 = 1 ✗, B = 2 × 2 = 4 ✓, C = 1 × 1 = 1 ✗, D = 2 × 1 
 
 **Jawab: (B) sec²α sec²β** ✅
 
-✗ Agar dono bracket me sign ek jaisa hota, jaise (1 + tan α tan β)² + (tan α + tan β)² → beech ke pad +2ab aur +2ab jud ke 4 tan α tan β bach jaata, katta nahi → jawab sec²α sec²β + 4 tan α tan β, koi option seedha nahi.
+✗ Agar dono bracket me sign ek jaisa hota, jaise (1 + tan α tan β)² + (tan α + tan β)² → beech ke term +2ab aur +2ab jud ke 4 tan α tan β bach jaata, katta nahi → jawab sec²α sec²β + 4 tan α tan β, koi option seedha nahi.
 
 **Bas itna:** a, b likh ke kholo → ±2ab katega → (1 + a²)(1 + b²) → 1 + tan² = sec² → sec²α sec²β.
 

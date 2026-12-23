@@ -9,7 +9,7 @@
 
 > (a + b)/c = a/c + b/c
 
-Ye tabhi chalta hai jab neeche ek hi pad ho (yahan cos θ). Kyun chalta hai? Neeche wala c poore jod (a + b) ko bhaag de raha hai, to wo a ko bhi bhaag dega aur b ko bhi — bilkul jaise 12/4 = 8/4 + 4/4 = 2 + 1.
+Ye tabhi chalta hai jab neeche ek hi term ho (yahan cos θ). Kyun chalta hai? Neeche wala c poore jod (a + b) ko bhaag de raha hai, to wo a ko bhi bhaag dega aur b ko bhi — bilkul jaise 12/4 = 8/4 + 4/4 = 2 + 1.
 
 To:
 
@@ -55,5 +55,5 @@ Sahi pakda — aur yahi kamzori ki had hai. θ = 0° pe expression = (0 + 1)/1 =
 
 ✗ Agar neeche cos θ ki jagah (sin θ + cos θ) hota aur upar cos θ — yaani cos θ/(sin θ + cos θ) — to baantna nahi chalta (neeche jod hai, upar nahi baant sakte); wahan upar-neeche cos θ se bhaag ke 1/(tan θ + 1) banta.
 
-**Bas itna:** neeche ek pad ho to upar ke har hisse ko alag bhaag do; aur sin θ + cos θ kabhi 1 nahi — 1 sirf squares ka jod hai.
+**Bas itna:** neeche ek term ho to upar ke har hisse ko alag bhaag do; aur sin θ + cos θ kabhi 1 nahi — 1 sirf squares ka jod hai.
 KHATAM | CGL26:27_Oct_S3_Q4963

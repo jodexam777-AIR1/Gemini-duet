@@ -22,13 +22,13 @@ Ulta kram.
 
 > cot²θ − cosec²θ = −(cosec²θ − cot²θ) = −(1) = −1
 
-Kyun minus bahar nikaala? Identity sirf "cosec² − cot²" wale kram me 1 deti hai. Sawaal wale kram ko us roop me laane ka ek hi raasta hai — dono pad ki jagah badlo, to sign badal jaata hai (a − b = −(b − a)).
+Kyun minus bahar nikaala? Identity sirf "cosec² − cot²" wale kram me 1 deti hai. Sawaal wale kram ko us roop me laane ka ek hi raasta hai — dono term ki jagah badlo, to sign badal jaata hai (a − b = −(b − a)).
 
 ---
 
 🛑 Ruk. Tera haath option C (1) pe jaa raha hai na?
 
-Yahan sabse common galti: "cot, cosec, square — identity 1" dekh ke seedha 1 tick. Galat kyun: 1 tab aata hai jab **bada pad pehle** ho. Yahan chhota pad pehle hai.
+Yahan sabse common galti: "cot, cosec, square — identity 1" dekh ke seedha 1 tick. Galat kyun: 1 tab aata hai jab **bada term pehle** ho. Yahan chhota term pehle hai.
 
 🤔 Ab tu poochega: "Sir, kaise yaad rakhoon kaunsa bada hai?"
 

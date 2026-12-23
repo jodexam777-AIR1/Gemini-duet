@@ -17,7 +17,7 @@ sin²θ + cos²θ to seedha 1 ban jaata hai. Bachta sirf **sin θ cos θ**. Yahi
 
 To naam de de: **k = sin θ cos θ**
 
-Kyun naam diya? ⁴ aur ⁶ ki ghaat seedha kholte to 10 se zyada pad bante — har pad me sin aur cos ki alag ghaat — aur sign ki galti pakki thi. k rakhne se har bracket ek chhoti line ban jaata hai.
+Kyun naam diya? ⁴ aur ⁶ ki ghaat seedha kholte to 10 se zyada term bante — har term me sin aur cos ki alag ghaat — aur sign ki galti pakki thi. k rakhne se har bracket ek chhoti line ban jaata hai.
 
 ---
 
@@ -31,7 +31,7 @@ Kyun naam diya? ⁴ aur ⁶ ki ghaat seedha kholte to 10 se zyada pad bante — 
 
 Kyun ⁴ ko (²)² likha? (a − b)⁴ ka poora vistar yaad rakhne ki zaroorat nahi padti. Square pehle se pata hai (1 − 2k), bas uska square aur.
 
-🛑 Ruk. (1 − 2k)² me log sirf 1 − 4k likh dete hain, 4k² bhool jaate hain. Phir aakhir me ek k² wala pad akela bachta hai aur lagta hai "kat hi nahi raha". (a − b)² = a² − 2ab + b² — teen pad, chaar nahi, do nahi.
+🛑 Ruk. (1 − 2k)² me log sirf 1 − 4k likh dete hain, 4k² bhool jaate hain. Phir aakhir me ek k² wala term akela bachta hai aur lagta hai "kat hi nahi raha". (a − b)² = a² − 2ab + b² — teen term, chaar nahi, do nahi.
 
 **Doosra bracket:**
 
@@ -83,5 +83,5 @@ Check ek line: θ = 0° → 3(0 − 1)⁴ + 6(0 + 1)² + 4(0 + 1) = 3 + 6 + 4 = 
 
 ✗ Agar beech wala 6(sin θ + cos θ)² ki jagah 6(sin θ − cos θ)² hota → 6(1 − 2k) = 6 − 12k, ab −12k − 12k = −24k katta nahi, value 13 − 24k ban jaati (θ pe tiki) — tab 13 galat.
 
-**Bas itna:** sin, cos ki ghaat wale bracket + jawab sirf number → k = sin θ cos θ rakho, har bracket ko 1 aur k me likho; k wale pad kat ke bacha number hi jawab.
+**Bas itna:** sin, cos ki ghaat wale bracket + jawab sirf number → k = sin θ cos θ rakho, har bracket ko 1 aur k me likho; k wale term kat ke bacha number hi jawab.
 KHATAM | SSC:SELECTION_2026_09#17

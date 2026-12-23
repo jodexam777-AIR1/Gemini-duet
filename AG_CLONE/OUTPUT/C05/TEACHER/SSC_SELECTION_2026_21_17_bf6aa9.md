@@ -20,7 +20,7 @@ Kyun yahi formula? Inme neeche wala (a + b) ya (a − b) khud ek factor ban ke b
 
 **🤔 Ab tu poochega: "Dono bhinn ka LCM le ke jod deta to?"**
 
-Sahi pakda — sochna banta hai. Par LCM lete to neeche (cos θ + sin θ)(cos θ − sin θ) aata aur upar cube ko doosre bracket se guna karna padta — cos⁴θ, sin⁴θ, cos³θ sin θ jaise lambe pad bante. Wahin phans jaate. Formula se har bhinn apne aap 3 chhote pad me badal jaata hai. Jab neeche wala upar ka factor ho, to LCM nahi, kaatna.
+Sahi pakda — sochna banta hai. Par LCM lete to neeche (cos θ + sin θ)(cos θ − sin θ) aata aur upar cube ko doosre bracket se guna karna padta — cos⁴θ, sin⁴θ, cos³θ sin θ jaise lambe term bante. Wahin phans jaate. Formula se har bhinn apne aap 3 chhote term me badal jaata hai. Jab neeche wala upar ka factor ho, to LCM nahi, kaatna.
 
 ---
 
@@ -44,7 +44,7 @@ Kyun a = cos θ, b = sin θ rakhne se itna saaf hua? Kyunki a² + b² = cos²θ 
 
 🛑 Ruk. Yahan sign ki gadbad hoti hai. a³ + b³ ke bracket me beech me **minus** (−ab), aur a³ − b³ ke bracket me beech me **plus** (+ab). Sabse common galti: ek hi bracket (jaise a² − ab + b²) dono jagah laga dena. Galat kyun: tab dono bhinn me −sin θ cos θ aata, katta nahi, aur 2 − 2 sin θ cos θ bachta — jo θ pe tika hai, options me hai hi nahi. (Dono ke sign aapas me palat do to is sawaal me 2 bach jaata hai — par wo sirf yahan ki kismat hai; akela (a³ − b³)/(a − b) aaye to ulta sign seedha galat jawab dega.)
 
-Pakki pehchaan: bracket ke andar beech ka chihn hamesha bahar wale ka ulta. Saboot — khol ke dekh: (a + b)(a² − ab + b²) = a³ − a²b + ab² + a²b − ab² + b³ = a³ + b³ ✓ — beech ke saare pad kat gaye, isiliye wahan minus chahiye tha.
+Pakki pehchaan: bracket ke andar beech ka chihn hamesha bahar wale ka ulta. Saboot — khol ke dekh: (a + b)(a² − ab + b²) = a³ − a²b + ab² + a²b − ab² + b³ = a³ + b³ ✓ — beech ke saare term kat gaye, isiliye wahan minus chahiye tha.
 
 ---
 

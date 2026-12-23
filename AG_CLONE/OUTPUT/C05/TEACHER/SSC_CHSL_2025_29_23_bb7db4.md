@@ -2,7 +2,7 @@
 
 Sawaal: **(sin x + cos x)²** ko simplify karna hai.
 
-Sabse zaroori cheez: bracket ke **bahar** square hai. Matlab poore jod ka square — har pad ka alag square nahi.
+Sabse zaroori cheez: bracket ke **bahar** square hai. Matlab poore jod ka square — har term ka alag square nahi.
 
 ---
 
@@ -32,7 +32,7 @@ Kyun ye kadam? Upar wale roop me sin²x + cos²x alag pade hain — options me i
 
 Sabse common galti: **(a + b)² = a² + b²** maan lena — beech ka **2ab** chhod dena. Tab sin²x + cos²x = 1 → option A. Ya wahi chhod ke sin²x + cos²x likh diya → option B.
 
-Galat kyun: (a + b)² = (a + b)(a + b). Isko kholo to 4 pad aate hain: a·a, a·b, b·a, b·b. Beech wale do (ab + ba) mil ke **2ab** bante hain. Inhe chhodna = do pad gaayab kar dena.
+Galat kyun: (a + b)² = (a + b)(a + b). Isko kholo to 4 term aate hain: a·a, a·b, b·a, b·b. Beech wale do (ab + ba) mil ke **2ab** bante hain. Inhe chhodna = do term gaayab kar dena.
 
 Chhote number se dekh: (2 + 3)² = 25, par 2² + 3² = 13. Farak 12 = 2 × 2 × 3 = 2ab ✓. 2ab chhoda to jawab hi badal gaya.
 
@@ -60,7 +60,7 @@ C: 1 + 1/√2 + 1/√2 = 1 + √2 ≈ 2.41 ✗
 
 **Jawab: (D) 1 + 2 sin x cos x** ✅
 
-✗ Agar "(sin x + cos x)²" ki jagah "(sin x − cos x)²" hota → beech ka pad minus ban jaata: 1 − 2 sin x cos x — D galat.
+✗ Agar "(sin x + cos x)²" ki jagah "(sin x − cos x)²" hota → beech ka term minus ban jaata: 1 − 2 sin x cos x — D galat.
 
 **Bas itna:** (sin x + cos x)² = 1 + 2 sin x cos x; beech ka 2ab kabhi mat chhodna.
 KHATAM | SSC:CHSL_2025_29#23

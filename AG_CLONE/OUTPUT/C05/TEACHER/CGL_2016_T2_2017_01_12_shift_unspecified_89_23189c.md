@@ -53,7 +53,7 @@ sin⁶θ + cos⁶θ = a³ + b³ = 1³ − 3k(1) = **1 − 3k**
 
 Dekh: 2 × 3k = 6k aur 3 × 2k = 6k. Examiner ne 2 aur 3 isiliye rakhe ki k poora kat jaaye aur θ pe kuch na bache. Isi wajah se jawab ek pakka number hai.
 
-Aur option A (−1) ka jaal: jo aakhri "+ 1" jodna bhool jaaye, uske paas 2 − 3 = −1 bachega. Aur jis sawaal me "+ 1" likha hi na ho, wahan sach me −1 hi jawab hota hai (2 − 3). Isliye har baar expression ka aakhri pad dobara dekh.
+Aur option A (−1) ka jaal: jo aakhri "+ 1" jodna bhool jaaye, uske paas 2 − 3 = −1 bachega. Aur jis sawaal me "+ 1" likha hi na ho, wahan sach me −1 hi jawab hota hai (2 − 3). Isliye har baar expression ka aakhri term dobara dekh.
 
 ---
 

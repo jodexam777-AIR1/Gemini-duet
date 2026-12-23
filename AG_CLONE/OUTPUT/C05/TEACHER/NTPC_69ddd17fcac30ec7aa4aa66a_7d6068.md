@@ -1,4 +1,4 @@
-RRB NTPC 2026 — chaar pad, chaar ajeeb angle. Table kaam nahi aayegi, jodi chahiye.
+RRB NTPC 2026 — chaar term, chaar ajeeb angle. Table kaam nahi aayegi, jodi chahiye.
 
 ---
 
@@ -6,7 +6,7 @@ RRB NTPC 2026 — chaar pad, chaar ajeeb angle. Table kaam nahi aayegi, jodi cha
 
 30°, 45°, 60° hote to value daal ke hal kar lete. Yahan wo raasta band hai.
 
-To ek hi raasta bachta hai — pad aapas me kat jaayein aur ek fixed number bache. Katne ke liye identity chahiye.
+To ek hi raasta bachta hai — term aapas me kat jaayein aur ek fixed number bache. Katne ke liye identity chahiye.
 
 ---
 
@@ -30,7 +30,7 @@ Ab gunaank (coefficient) bhi dekh:
 - 3 sec²56° aur 3 cot²34° — dono pe 3
 - cosec²63° aur tan²27° — dono pe kuch nahi (yaani 1)
 
-Gunaank bhi wahi jodi bata rahe hain. Kyun gunaank ka barabar hona zaroori: identity lagane ke liye dono pad se same number common nikalna padta hai; tabhi bracket me "sec² − tan²" jaisa pura jodaa banta hai.
+Gunaank bhi wahi jodi bata rahe hain. Kyun gunaank ka barabar hona zaroori: identity lagane ke liye dono term se same number common nikalna padta hai; tabhi bracket me "sec² − tan²" jaisa pura jodaa banta hai.
 
 ---
 
@@ -76,13 +76,13 @@ Examiner ne har adhoore hal ka jawab option me rakh diya hai. Isliye dono jodi k
 
 **🤔 Ab tu poochega: "cosec²63° ko cot²34° ke saath kyun nahi joda? Dono me cosec-cot hi to hai."**
 
-Sahi pakda — naam dekh ke yahi lagta hai. Par 63° + 34° = 97°, 90° nahi. Na angle ek, na complementary — koi identity nahi lagti, kuch nahi kat-ta. Upar se ek pad pe gunaank 1 hai, doosre pe 3 — common bhi nahi nikalta.
+Sahi pakda — naam dekh ke yahi lagta hai. Par 63° + 34° = 97°, 90° nahi. Na angle ek, na complementary — koi identity nahi lagti, kuch nahi kat-ta. Upar se ek term pe gunaank 1 hai, doosre pe 3 — common bhi nahi nikalta.
 
 Isliye jodi ka faisla naam (cosec/cot) se nahi hota — **angle ka jod 90° aur gunaank barabar**, ye do cheezein dekh.
 
 ---
 
-**Pehchaan:** table se bahar wale angle + do-do pad jinke angle ka jod 90° + beech me minus → ek angle ko complementary me badlo, phir sec² − tan² = 1 / cosec² − cot² = 1. Is type ke 3 sawaal aaye hain — sab isi raaste se.
+**Pehchaan:** table se bahar wale angle + do-do term jinke angle ka jod 90° + beech me minus → ek angle ko complementary me badlo, phir sec² − tan² = 1 / cosec² − cot² = 1. Is type ke 3 sawaal aaye hain — sab isi raaste se.
 
 ---
 

@@ -15,14 +15,14 @@ tan θ dono jagah plus. Par sec θ aur 1 ke sign upar-neeche ulte hain.
 
 **To ab kya? Sab sin-cos me badal dein?**
 
-Karke dekh: upar (sin θ − 1 + cos θ)/cos θ, neeche (sin θ + 1 − cos θ)/cos θ. cos θ kat gaya, bacha (sin θ + cos θ − 1)/(sin θ − cos θ + 1). Koi pad nahi katta — yahin atak jaate. Isliye ye raasta chhod.
+Karke dekh: upar (sin θ − 1 + cos θ)/cos θ, neeche (sin θ + 1 − cos θ)/cos θ. cos θ kat gaya, bacha (sin θ + cos θ − 1)/(sin θ − cos θ + 1). Koi term nahi katta — yahin atak jaate. Isliye ye raasta chhod.
 
-**Asli chaabi: akela "1" hi wo pad hai jo tan-sec me likha nahi hai. Use tan-sec me likh do.**
+**Asli chaabi: akela "1" hi wo term hai jo tan-sec me likha nahi hai. Use tan-sec me likh do.**
 
 > sec²θ − tan²θ = 1
 > isliye 1 = (sec θ − tan θ)(sec θ + tan θ)
 
-Kyun yahi identity? Kyunki expression me tan aur sec hain — aur sirf yahi identity 1 ko tan-sec ke guna me todti hai. 1 ko todte hi upar ka har pad tan-sec me aa jaata hai, aur common factor nikal sakta hai.
+Kyun yahi identity? Kyunki expression me tan aur sec hain — aur sirf yahi identity 1 ko tan-sec ke guna me todti hai. 1 ko todte hi upar ka har term tan-sec me aa jaata hai, aur common factor nikal sakta hai.
 
 ---
 
@@ -34,7 +34,7 @@ tan θ − sec θ = −(sec θ − tan θ), aur 1 = (sec θ − tan θ)(sec θ +
 
 = −(sec θ − tan θ) + (sec θ − tan θ)(sec θ + tan θ)
 
-Dono pad me (sec θ − tan θ) hai → bahar nikaal:
+Dono term me (sec θ − tan θ) hai → bahar nikaal:
 
 = (sec θ − tan θ)(sec θ + tan θ − 1)
 
